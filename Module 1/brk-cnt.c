@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main(){
+  int n;
+  printf("Enter the value of n :");
+  scanf("%d",&n);
+  for (int i=1; i<=n;i++){
+    if (i%2==0){
+        continue;
+    }
+    printf("%d\n",i);
+    if (i==15){
+        break;
+    }
+  }
+  return 0;
+}
+
